@@ -59,7 +59,7 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/RaviYadavO4/LinguaFree.git
    ```
 2. **Open in Android Studio:**
     - Open Android Studio (Ladybug or newer recommended).
